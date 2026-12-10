@@ -23,6 +23,33 @@ export const RECORD_THRESHOLD = 3;
 export const SCHEMA_VERSION = 1;
 const ID_PATTERN = /^(?=.{1,64}$)[A-Za-z0-9][A-Za-z0-9._-]*(?: [A-Za-z0-9._-]+)*$/;
 const VERSION_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._+-]{0,39}$/;
+// One token: an optional v or e, numbers joined by dots, then an optional release marker
+// (1.0rc1, 1.2.3-beta, 1.2.3-rc.1) and optional numeric build metadata (1.2.3+build.4). Free text
+// in the ending is refused, so "v0.1.8 Bob", "1.2.alice" and "1.2.3-alice" never show.
+const VERSION_TEXT = /^(?=.{1,40}$)[ve]?\d+(?:\.\d+)+(?:-?(?:alpha|beta|rc|pre|preview|nightly|dev|hotfix|hf|a|b)\.?\d*)?(?:\+(?:build\.?)?\d+(?:\.\d+)*)?$/i;
+const STEAM_ID = /7656\d{13}/;
+
+// Holds an IPv4 address shape anywhere: four numbers in a row joined by dots, each 0 to 255. Real
+// versions shaped like that (Harmony's 2.4.2.248) are refused too, since a player's address must never show.
+function isAddressShaped(text) {
+  return (text.match(/\d+(?:\.\d+)*/g) ?? []).some(run => {
+    const parts = run.split('.').map(Number);
+    return parts.some((_, i) => i + 4 <= parts.length && parts.slice(i, i + 4).every(p => p <= 255));
+  });
+}
+
+/**
+ * Whether text a player sent reads like a version (see VERSION_TEXT), and is never a Steam ID or
+ * shaped like an IPv4 address. So a name, a note or "1 Bob" never shows as a version.
+ * Shared with tally-mod-compat.mjs.
+ */
+export function isVersionText(text) {
+  if (!VERSION_TEXT.test(text)) return false;
+  return !STEAM_ID.test(text) && !isAddressShaped(text);
+}
+
+// A version in a record: one that reads like a version and fits the record format (no spaces).
+const recordVersion = v => isVersionText(v) && VERSION_PATTERN.test(v);
 const MAX_VERSIONS = 20;
 
 /** "Works", "Broken" or null from the counts. */
@@ -71,10 +98,10 @@ export function buildRecords(mods, reportsByEntry = new Map(), { previous = null
     const versions = [];
     for (const r of agree) {
       const v = String(r.version ?? '').trim();
-      if (VERSION_PATTERN.test(v) && !versions.some(x => x.toLowerCase() === v.toLowerCase())) versions.push(v);
+      if (recordVersion(v) && !versions.some(x => x.toLowerCase() === v.toLowerCase())) versions.push(v);
     }
     if (versions.length) record.TestedVersions = versions.slice(0, MAX_VERSIONS);
-    const coop = mostCommon(agree.map(r => String(r.coop ?? '').trim()).filter(v => VERSION_PATTERN.test(v)));
+    const coop = mostCommon(agree.map(r => String(r.coop ?? '').trim()).filter(recordVersion));
     if (coop) record.TestedCoopVersion = coop;
     record.Notes = notesFor(works, broken);
     const workshop = String(m.workshop ?? '').trim();

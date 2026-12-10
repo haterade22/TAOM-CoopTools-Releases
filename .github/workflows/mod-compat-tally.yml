@@ -3,7 +3,7 @@
 # In the launcher repository it does not run; only files under .github/workflows run.
 #
 # Counts the approved TAOM mod reports (.github/scripts/tally-taom-compat.mjs) into the count
-# fields of compat/taom-mod-compat.json (works, broken, clientOnly, lastReport) and writes MODS.md.
+# fields of compat/taom-mod-compat.json (works, broken, clientOnly, lastReport, played) and writes MODS.md.
 # The hand checked fields (tag, class, source, checked, note and the rest) are never changed.
 #
 # The one click reports the TAOM tools send through server/mod-reports-worker arrive with the
