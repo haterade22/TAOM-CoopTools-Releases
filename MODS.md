@@ -162,7 +162,7 @@ TAOM 2.0.41+ works on Bannerlord 1.5.7 with Coop v0.1.8 and Coodsz TAOM Tools v1
 
 | Mod | Players | Played on | Checked | Note |
 | --- | --- | --- | --- | --- |
-| TAOM.CoopCompat | 1 works, 0 broken<br>last 2026-12-13 | Mod v2.0.42<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
+| TAOM.CoopCompat | 1 works, 2 broken<br>last 2026-12-15 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 
 ## How to report a mod
 
