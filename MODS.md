@@ -25,7 +25,7 @@ TAOM 2.0.41+ works on Bannerlord 1.5.7 with Coop v0.1.8 and Coodsz TAOM Tools v1
 | [Reported working](#reported-working) | 7 | Reported working in TAOM singleplayer, not tested in Coop yet. |
 | [Risky](#risky) | 59 | Can work, but it changes campaign logic or battles, or is not tested with TAOM yet. The note says why. |
 | [Broken](#broken) | 4 | Known to break TAOM or Coop. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 5 | Players reported it, it has not been checked. |
+| [Not checked yet](#not-checked-yet) | 6 | Players reported it, it has not been checked. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -42,7 +42,7 @@ TAOM 2.0.41+ works on Bannerlord 1.5.7 with Coop v0.1.8 and Coodsz TAOM Tools v1
 | Immersive Battlefields |  |  | 2026-10-18 | Not on the Workshop. Battle looks only. |
 | Raise your Banner |  |  | 2026-10-18 | Not on the Workshop. Load Banner Fix before it. |
 | Raise your Torch |  |  | 2026-10-18 | Not on the Workshop. Battle looks only. |
-| [RTS Camera](https://steamcommunity.com/sharedfiles/filedetails/?id=3747725551) |  |  | 2026-10-18 | Camera and battle orders. TAOM players found it works at the very bottom of the load order, after its Harmony link is removed, which the TAOM dependency fix does. One TAOM player saw an endless loading screen when going into battle with a wounded hero. |
+| [RTS Camera](https://steamcommunity.com/sharedfiles/filedetails/?id=3747725551) | 1 works, 0 broken<br>last 2026-12-27 | Mod v5.5.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 | 2026-10-18 | Camera and battle orders. TAOM players found it works at the very bottom of the load order, after its Harmony link is removed, which the TAOM dependency fix does. One TAOM player saw an endless loading screen when going into battle with a wounded hero. |
 | [RTS Camera Command System](https://steamcommunity.com/sharedfiles/filedetails/?id=3747771970) |  |  | 2026-10-18 | Needs RTS Camera. Keep it at the very bottom, right after RTS Camera. |
 | [Xorberax's Legacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2875138158) |  |  | 2026-10-18 | Client only. Its code crashes a dedicated server, so the server keeps it in the list with its code off. Needs the TAOM Xorberax patch from 2026-10-14 or newer; an older patch says TAOM differs from the inspected build and the cleave patch was not installed. The patch goes last, after Xorberax's Legacy. |
 
@@ -109,7 +109,7 @@ TAOM 2.0.41+ works on Bannerlord 1.5.7 with Coop v0.1.8 and Coodsz TAOM Tools v1
 | Draks Battle Tweaks |  |  |  | On a TAOM singleplayer list. Changes battles. In Coop battles that can go out of step. |
 | Draks Character Stuff |  |  |  | On a TAOM singleplayer list. Changes campaign logic. In Coop that can put players out of step. |
 | Draks Crafting |  |  |  | On a TAOM singleplayer list. Changes campaign logic. In Coop that can put players out of step. |
-| Dual Wield |  |  |  | Changes battles. In Coop battles that can go out of step. |
+| Dual Wield | 1 works, 0 broken<br>last 2026-12-27 | Mod v0.10.8<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Changes battles. In Coop battles that can go out of step. |
 | Dual Wield - TAOM |  |  |  | On a TAOM singleplayer list. Needs Dual Wield. Changes battles. In Coop battles that can go out of step. |
 | Enhanced Battle Ballista |  |  |  | Changes battles. In Coop battles that can go out of step. |
 | [Fourberie](https://www.nexusmods.com/mountandblade2bannerlord/mods/2969) |  |  | 2026-10-18 (server load test) | The TAOM developer updated his Fourberie patch for TAOM 2.0.29.5. Changes battles. In Coop battles that can go out of step. Passed the automatic server load test on 2026-10-18 with version v1.4.8.3. Joining was not tested. |
@@ -167,6 +167,7 @@ TAOM 2.0.41+ works on Bannerlord 1.5.7 with Coop v0.1.8 and Coodsz TAOM Tools v1
 | Marry Anyone Updated | 1 works, 0 broken<br>last 2026-12-24 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | TAOM | 1 works, 0 broken<br>last 2026-12-23 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | TAOM.CoopCompat | 1 works, 2 broken<br>last 2026-12-15 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Town Training | 1 works, 0 broken<br>last 2026-12-27 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 
 ## How to report a mod
 
@@ -175,4 +176,4 @@ game) and pick Works or Broken for each mod. No GitHub account is needed. A repo
 day later.
 With a GitHub account you can also use the [report form](https://github.com/haterade22/TAOM-CoopTools-Releases/issues/new?template=mod-compat.yml).
 
-102 mods. List updated 2026-11-21.
+103 mods. List updated 2026-11-21.
