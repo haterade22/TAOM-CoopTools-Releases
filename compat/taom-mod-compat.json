@@ -111,6 +111,7 @@
     { "id": "MarryAnyoneUpdated", "name": "Marry Anyone Updated", "works": 1, "broken": 0, "lastReport": "2026-12-24", "played": {"coop":"v0.1.8","game":"v1.5.7"} },
     { "id": "TAOM", "name": "TAOM", "works": 1, "broken": 0, "lastReport": "2026-12-23", "played": {"coop":"v0.1.8","game":"v1.5.7"} },
     { "id": "TAOM.CoopCompat", "name": "TAOM.CoopCompat", "works": 1, "broken": 2, "lastReport": "2026-12-15", "played": {"coop":"v0.1.8","game":"v1.5.7"} },
+    { "id": "TAOM.Dependencies", "name": "TAOM.Dependencies", "works": 1, "broken": 0, "lastReport": "2026-12-29" },
     { "id": "TownTraining", "name": "Town Training", "works": 1, "broken": 0, "lastReport": "2026-12-27", "played": {"mod":"v1.0.0","coop":"v0.1.8","game":"v1.5.7"} }
   ]
 }
