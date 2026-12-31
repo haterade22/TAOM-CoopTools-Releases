@@ -25,7 +25,7 @@ TAOM 2.0.41+ works on Bannerlord 1.5.7 with Coop v0.1.8 and Coodsz TAOM Tools v1
 | [Reported working](#reported-working) | 7 | Reported working in TAOM singleplayer, not tested in Coop yet. |
 | [Risky](#risky) | 59 | Can work, but it changes campaign logic or battles, or is not tested with TAOM yet. The note says why. |
 | [Broken](#broken) | 4 | Known to break TAOM or Coop. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 7 | Players reported it, it has not been checked. |
+| [Not checked yet](#not-checked-yet) | 8 | Players reported it, it has not been checked. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -164,6 +164,7 @@ TAOM 2.0.41+ works on Bannerlord 1.5.7 with Coop v0.1.8 and Coodsz TAOM Tools v1
 | --- | --- | --- | --- | --- |
 | Cleave Dismemberment | 1 works, 0 broken<br>last 2026-12-24 | Mod v2.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | I Don't Care - Campaign Log Filter | 1 works, 0 broken<br>last 2026-12-24 | Mod v2.10.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| LOTRLOME_Armory | 1 works, 0 broken<br>last 2026-12-30 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Marry Anyone Updated | 1 works, 0 broken<br>last 2026-12-24 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | TAOM | 1 works, 0 broken<br>last 2026-12-23 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | TAOM.CoopCompat | 1 works, 2 broken<br>last 2026-12-15 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -177,4 +178,4 @@ game) and pick Works or Broken for each mod. No GitHub account is needed. A repo
 day later.
 With a GitHub account you can also use the [report form](https://github.com/haterade22/TAOM-CoopTools-Releases/issues/new?template=mod-compat.yml).
 
-104 mods. List updated 2026-11-21.
+105 mods. List updated 2026-11-21.
